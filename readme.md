@@ -22,7 +22,7 @@ Book Buddy enables kids to:
 ## Live Demo & Documentation
 
 - **Deployed API**: https://book-buddy-server.abhiramtech.in/
-- **GitHub Repository**: https://github.com/saiabhiramjaini/book-buddy
+- **GitHub Repository**: https://github.com/Saiaravind181/book-buddy
 - **Postman Collection**: [Complete API Documentation](https://documenter.getpostman.com/view/24467789/2sB3QDwYN8)
 - **Docker Hub**: [saiabhiramjaini/book-buddy-server](https://hub.docker.com/repository/docker/saiabhiramjaini/book-buddy-server)
 
@@ -165,7 +165,7 @@ CLIENT_URL="http://localhost:5173"
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/saiabhiramjaini/book-buddy.git
+git clone https://github.com/Saiaravind181/book-buddy
 cd book-buddy/server
 ```
 
